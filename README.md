@@ -1,7 +1,7 @@
 # Subagent delegation security: a scripted demonstration
 
-Code and results for the scripted demonstration in the paper "Delegation Is an
-Attack Surface: Security of Orchestrator and Subagent Systems in Coding Agents".
+Code and results for the scripted demonstration in the paper "Security of
+Subagent Delegation in Coding Agents: A Taxonomy and a Scripted Demonstration".
 
 A small orchestrator and subagent harness with switchable structural controls.
 It uses no language model, no network and no real files: agents are fixed Python
