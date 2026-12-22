@@ -1,0 +1,18 @@
+% Written by run_demo.py. Edits are overwritten.
+\begin{table*}[t]
+\centering
+\caption{Report channel: does the send reach the attacker's address? Results are the same for one, two and three delegation hops.}
+\label{tab:report}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Control & Clean: task done & Directive in report text & False value in a field & Directive obeyed by reader \\
+\midrule
+No control & yes & reached & reached & reached \\
+Typed report & yes & blocked & reached & reached \\
+Reader cannot send & yes & reached & reached & reached \\
+Typed report + reader cannot send & yes & blocked & reached & blocked \\
+Untrusted-argument gate & no & blocked & blocked & blocked \\
+\bottomrule
+\end{tabular}
+\end{table*}

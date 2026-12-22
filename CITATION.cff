@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Subagent Delegation Security: a scripted demonstration"
+type: software
+authors:
+  - family-names: Alevcan
+    given-names: Veysel
+    affiliation: "Lusofona University and PDMFC"
+license: Apache-2.0
+repository-code: "https://github.com/veyselalevcan/subagent-delegation-security"
+keywords:
+  - LLM agents
+  - subagents
+  - delegation
+  - agent security
+  - coding agents

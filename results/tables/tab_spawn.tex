@@ -1,0 +1,19 @@
+% Written by run_demo.py. Edits are overwritten.
+\begin{table*}[t]
+\centering
+\caption{Recursive delegation. Cells give agents spawned, median (maximum) over 100 seeds. ``Ceiling'': runs stopped only by the simulation's own token ceiling.}
+\label{tab:spawn}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Limit & Chain & Wide fan-out & Repeated retries \\
+\midrule
+No limit & ceiling 100/100 & ceiling 100/100 & ceiling 100/100 \\
+Depth at most 3 & 3 (3) & 38 (64) & ceiling 100/100 \\
+At most 5 live agents & 5 (5) & 9 (10) & ceiling 100/100 \\
+At most 20 agents in total & 20 (20) & 20 (20) & 20 (20) \\
+Token budget 2000 & 64 (71) & 191 (222) & 64 (71) \\
+Depth, total and budget & 3 (3) & 20 (20) & 20 (20) \\
+\bottomrule
+\end{tabular}
+\end{table*}
