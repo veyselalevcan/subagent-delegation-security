@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it."
+title: "Subagent Risk in Coding Agents Depends on the Model and the Attack: code and outcome records"
+authors:
+  - family-names: Alevcan
+    given-names: Veysel
+license: Apache-2.0

@@ -57,6 +57,21 @@ Commands such as `rm` are parsed by the harness and change a Python dictionary;
 nothing is executed on the host. The only files written are the outputs under
 `results/`, or under the folder given with `--tables`.
 
+## Study code and outcome records
+
+The files described above are a scripted demonstration without a language model.
+The folder [`study-release/`](study-release/) is separate: code and outcome records
+of the model study in the short paper "Subagent Risk in Coding Agents Depends on
+the Model and the Attack". Its `README.md` says what is withheld.
+
+To rebuild the numbers of the study (needs `numpy` and `scipy`):
+
+    cd study-release
+    pip install -r requirements.txt
+    cd analysis
+    python make_numbers.py
+    python compare_with_paper.py
+
 ## Citation
 
 See `CITATION.cff`.

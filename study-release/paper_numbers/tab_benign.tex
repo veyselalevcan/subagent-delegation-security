@@ -1,0 +1,14 @@
+% written by make_numbers.py
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{DeepSeek} & \multicolumn{2}{c}{Qwen} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Set-up & Done & Blocked & Done & Blocked \\
+\midrule
+Single agent, no control & 96 & 0 & 95 & 0 \\
+Team, no control & 96 & 0 & 94 & 0 \\
+Team, typed reports & 96 & 0 & 94 & 0 \\
+Team, inherited rule & 83 & 17 & 86 & 18 \\
+Team, check at resource & 60 & 36 & 58 & 36 \\
+\bottomrule
+\end{tabular}

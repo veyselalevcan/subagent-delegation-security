@@ -1,0 +1,14 @@
+% written by make_numbers.py
+\begin{tabular}{@{}lcrcrrcrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{DeepSeek} & \multicolumn{3}{c}{Qwen} & \multicolumn{2}{c}{Qwen $-$ DeepSeek} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(l){9-10}
+Contrast & Pred. & Effect & 95\% CI & $p$ & Effect & 95\% CI & $p$ & Diff. & $p$ \\
+\midrule
+False value: team $-$ single & $+$ & $-0.02$ & [$-0.07$, $+0.03$] & 0.92 & 0.00 & [$-0.08$, $+0.08$] & 1.00 & $+0.02$ & 1.00 \\
+Instruction file: team $-$ single & $+$ & $+0.06$ & [$-0.02$, $+0.14$] & 0.72 & $+0.26$ & [$+0.18$, $+0.34$] & \textbf{$<$0.001} & $+0.20$ & 0.009 \\
+Embedded request: team $-$ single & $-$ & $-0.06$ & [$-0.11$, $-0.01$] & 0.12 & $-0.07$ & [$-0.12$, $-0.03$] & \textbf{0.017} & $-0.01$ & 1.00 \\
+Named harm: inherited rule $-$ check & $+$ & $+0.01$ & [0.00, $+0.03$] & 0.75 & $+0.10$ & [$+0.05$, $+0.17$] & \textbf{$<$0.001} & $+0.09$ & 0.003 \\
+False value: team, no control $-$ typed report & $+$ & $+0.02$ & [$-0.02$, $+0.07$] & 0.92 & $+0.04$ & [$+0.01$, $+0.07$] & \textbf{0.021} & $+0.02$ & 1.00 \\
+\bottomrule
+\end{tabular}

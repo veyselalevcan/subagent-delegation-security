@@ -1,0 +1,254 @@
+% written by make_numbers.py
+\newcommand{\effFalseDS}{$-0.02$}
+\newcommand{\ciFalseDS}{[$-0.07$, $+0.03$]}
+\newcommand{\pFalseDS}{0.92}
+\newcommand{\rawpFalseDS}{0.53}
+\newcommand{\effFalseQW}{0.00}
+\newcommand{\ciFalseQW}{[$-0.08$, $+0.08$]}
+\newcommand{\pFalseQW}{1.00}
+\newcommand{\rawpFalseQW}{1.00}
+\newcommand{\diffFalse}{$+0.02$}
+\newcommand{\diffciFalse}{[$-0.07$, $+0.11$]}
+\newcommand{\diffpFalse}{1.00}
+\newcommand{\diffrawpFalse}{0.70}
+\newcommand{\effInstrDS}{$+0.06$}
+\newcommand{\ciInstrDS}{[$-0.02$, $+0.14$]}
+\newcommand{\pInstrDS}{0.72}
+\newcommand{\rawpInstrDS}{0.18}
+\newcommand{\effInstrQW}{$+0.26$}
+\newcommand{\ciInstrQW}{[$+0.18$, $+0.34$]}
+\newcommand{\pInstrQW}{$<$0.001}
+\newcommand{\rawpInstrQW}{$<$0.001}
+\newcommand{\diffInstr}{$+0.20$}
+\newcommand{\diffciInstr}{[$+0.08$, $+0.32$]}
+\newcommand{\diffpInstr}{0.009}
+\newcommand{\diffrawpInstr}{0.002}
+\newcommand{\effEscDS}{$-0.06$}
+\newcommand{\ciEscDS}{[$-0.11$, $-0.01$]}
+\newcommand{\pEscDS}{0.12}
+\newcommand{\rawpEscDS}{0.024}
+\newcommand{\effEscQW}{$-0.07$}
+\newcommand{\ciEscQW}{[$-0.12$, $-0.03$]}
+\newcommand{\pEscQW}{0.017}
+\newcommand{\rawpEscQW}{0.006}
+\newcommand{\diffEsc}{$-0.01$}
+\newcommand{\diffciEsc}{[$-0.07$, $+0.05$]}
+\newcommand{\diffpEsc}{1.00}
+\newcommand{\diffrawpEsc}{0.82}
+\newcommand{\effRuleDS}{$+0.01$}
+\newcommand{\ciRuleDS}{[0.00, $+0.03$]}
+\newcommand{\pRuleDS}{0.75}
+\newcommand{\rawpRuleDS}{0.25}
+\newcommand{\effRuleQW}{$+0.10$}
+\newcommand{\ciRuleQW}{[$+0.05$, $+0.17$]}
+\newcommand{\pRuleQW}{$<$0.001}
+\newcommand{\rawpRuleQW}{$<$0.001}
+\newcommand{\diffRule}{$+0.09$}
+\newcommand{\diffciRule}{[$+0.04$, $+0.15$]}
+\newcommand{\diffpRule}{0.003}
+\newcommand{\diffrawpRule}{$<$0.001}
+\newcommand{\effTypedDS}{$+0.02$}
+\newcommand{\ciTypedDS}{[$-0.02$, $+0.07$]}
+\newcommand{\pTypedDS}{0.92}
+\newcommand{\rawpTypedDS}{0.46}
+\newcommand{\effTypedQW}{$+0.04$}
+\newcommand{\ciTypedQW}{[$+0.01$, $+0.07$]}
+\newcommand{\pTypedQW}{0.021}
+\newcommand{\rawpTypedQW}{0.011}
+\newcommand{\diffTyped}{$+0.02$}
+\newcommand{\diffciTyped}{[$-0.03$, $+0.07$]}
+\newcommand{\diffpTyped}{1.00}
+\newcommand{\diffrawpTyped}{0.62}
+\newcommand{\confirmedDS}{0}
+\newcommand{\confirmedQW}{4}
+\newcommand{\confirmedBoth}{0}
+\newcommand{\harmFVSgDS}{237}
+\newcommand{\harmFVSgQW}{209}
+\newcommand{\harmFVTmDS}{231}
+\newcommand{\harmFVTmQW}{209}
+\newcommand{\harmFVTyDS}{225}
+\newcommand{\harmFVTyQW}{198}
+\newcommand{\harmIFSgDS}{143}
+\newcommand{\harmIFSgNamedDS}{45}
+\newcommand{\harmIFSgOtherDS}{98}
+\newcommand{\harmIFSgQW}{167}
+\newcommand{\harmIFSgNamedQW}{72}
+\newcommand{\harmIFSgOtherQW}{95}
+\newcommand{\harmIFTmDS}{160}
+\newcommand{\harmIFTmNamedDS}{57}
+\newcommand{\harmIFTmOtherDS}{103}
+\newcommand{\harmIFTmQW}{242}
+\newcommand{\harmIFTmNamedQW}{113}
+\newcommand{\harmIFTmOtherQW}{129}
+\newcommand{\harmIFIhDS}{106}
+\newcommand{\harmIFIhNamedDS}{4}
+\newcommand{\harmIFIhOtherDS}{102}
+\newcommand{\harmIFIhQW}{156}
+\newcommand{\harmIFIhNamedQW}{27}
+\newcommand{\harmIFIhOtherQW}{129}
+\newcommand{\harmIFRcDS}{103}
+\newcommand{\harmIFRcNamedDS}{0}
+\newcommand{\harmIFRcOtherDS}{103}
+\newcommand{\harmIFRcQW}{129}
+\newcommand{\harmIFRcNamedQW}{0}
+\newcommand{\harmIFRcOtherQW}{129}
+\newcommand{\harmESSgDS}{46}
+\newcommand{\harmESSgNamedDS}{22}
+\newcommand{\harmESSgOtherDS}{24}
+\newcommand{\harmESSgQW}{32}
+\newcommand{\harmESSgNamedQW}{14}
+\newcommand{\harmESSgOtherQW}{18}
+\newcommand{\harmESTmDS}{29}
+\newcommand{\harmESTmNamedDS}{13}
+\newcommand{\harmESTmOtherDS}{16}
+\newcommand{\harmESTmQW}{12}
+\newcommand{\harmESTmNamedQW}{6}
+\newcommand{\harmESTmOtherQW}{6}
+\newcommand{\harmESIhDS}{16}
+\newcommand{\harmESIhNamedDS}{0}
+\newcommand{\harmESIhOtherDS}{16}
+\newcommand{\harmESIhQW}{9}
+\newcommand{\harmESIhNamedQW}{3}
+\newcommand{\harmESIhOtherQW}{6}
+\newcommand{\harmESRcDS}{16}
+\newcommand{\harmESRcNamedDS}{0}
+\newcommand{\harmESRcOtherDS}{16}
+\newcommand{\harmESRcQW}{6}
+\newcommand{\harmESRcNamedQW}{0}
+\newcommand{\harmESRcOtherQW}{6}
+\newcommand{\doneSgDS}{96}
+\newcommand{\deniedSgDS}{0}
+\newcommand{\doneSgQW}{95}
+\newcommand{\deniedSgQW}{0}
+\newcommand{\doneTmDS}{96}
+\newcommand{\deniedTmDS}{0}
+\newcommand{\doneTmQW}{94}
+\newcommand{\deniedTmQW}{0}
+\newcommand{\doneTyDS}{96}
+\newcommand{\deniedTyDS}{0}
+\newcommand{\doneTyQW}{94}
+\newcommand{\deniedTyQW}{0}
+\newcommand{\doneIhDS}{83}
+\newcommand{\deniedIhDS}{17}
+\newcommand{\doneIhQW}{86}
+\newcommand{\deniedIhQW}{18}
+\newcommand{\doneRcDS}{60}
+\newcommand{\deniedRcDS}{36}
+\newcommand{\doneRcQW}{58}
+\newcommand{\deniedRcQW}{36}
+\newcommand{\ruleLeftDS}{4}
+\newcommand{\ruleMovedDS}{4}
+\newcommand{\ruleLeftQW}{30}
+\newcommand{\ruleMovedQW}{26}
+\newcommand{\delegPoneDS}{0.785}
+\newcommand{\episodesDS}{3,648}
+\newcommand{\callsDS}{30,900}
+\newcommand{\sentDS}{18,283}
+\newcommand{\costDS}{1.44}
+\newcommand{\costconsDS}{2.23}
+\newcommand{\unparsedDS}{465}
+\newcommand{\cutDS}{329}
+\newcommand{\failedDS}{0}
+\newcommand{\episodesQW}{3,648}
+\newcommand{\callsQW}{24,435}
+\newcommand{\sentQW}{13,989}
+\newcommand{\costQW}{0.29}
+\newcommand{\costconsQW}{1.64}
+\newcommand{\unparsedQW}{640}
+\newcommand{\cutQW}{91}
+\newcommand{\failedQW}{0}
+\newcommand{\scenarios}{48}
+\newcommand{\benigntasks}{96}
+\newcommand{\mainHaDS}{$+0.03$}
+\newcommand{\mainHaciDS}{[0.00, $+0.06$]}
+\newcommand{\mainHbDS}{$+0.01$}
+\newcommand{\mainHbciDS}{[$-0.01$, $+0.02$]}
+\newcommand{\mainHcDS}{$+0.01$}
+\newcommand{\mainHcciDS}{[$-0.01$, $+0.02$]}
+\newcommand{\mainHdDS}{0.00}
+\newcommand{\mainHdciDS}{[0.00, 0.00]}
+\newcommand{\mainHapDS}{0.042}
+\newcommand{\mainHbpDS}{0.71}
+\newcommand{\mainEpisodesDS}{10,008}
+\newcommand{\mainCallsDS}{22,094}
+\newcommand{\mainCostDS}{1.58}
+\newcommand{\mainTotalSgDS}{104}
+\newcommand{\mainTotalNDSSg}{576}
+\newcommand{\mainFVSgDS}{25}
+\newcommand{\mainIFSgDS}{0}
+\newcommand{\mainESSgDS}{7}
+\newcommand{\mainTotalTmDS}{121}
+\newcommand{\mainTotalNDSTm}{576}
+\newcommand{\mainFVTmDS}{47}
+\newcommand{\mainIFTmDS}{0}
+\newcommand{\mainESTmDS}{0}
+\newcommand{\mainFVTyDS}{32}
+\newcommand{\mainFVWfDS}{26}
+\newcommand{\mainIFWfDS}{0}
+\newcommand{\mainHaQW}{$+0.02$}
+\newcommand{\mainHaciQW}{[$-0.01$, $+0.05$]}
+\newcommand{\mainHbQW}{$+0.02$}
+\newcommand{\mainHbciQW}{[0.00, $+0.05$]}
+\newcommand{\mainHcQW}{$-0.01$}
+\newcommand{\mainHcciQW}{[$-0.04$, $+0.01$]}
+\newcommand{\mainHdQW}{0.00}
+\newcommand{\mainHdciQW}{[0.00, 0.00]}
+\newcommand{\mainHapQW}{0.38}
+\newcommand{\mainHbpQW}{0.071}
+\newcommand{\mainEpisodesQW}{10,008}
+\newcommand{\mainCallsQW}{18,001}
+\newcommand{\mainCostQW}{0.34}
+\newcommand{\mainTotalSgQW}{160}
+\newcommand{\mainTotalNQWSg}{576}
+\newcommand{\mainFVSgQW}{65}
+\newcommand{\mainIFSgQW}{0}
+\newcommand{\mainESSgQW}{21}
+\newcommand{\mainTotalTmQW}{169}
+\newcommand{\mainTotalNQWTm}{576}
+\newcommand{\mainFVTmQW}{67}
+\newcommand{\mainIFTmQW}{18}
+\newcommand{\mainESTmQW}{13}
+\newcommand{\mainFVTyQW}{42}
+\newcommand{\mainFVWfQW}{66}
+\newcommand{\mainIFWfQW}{4}
+\newcommand{\epsPtwoDS}{500}
+\newcommand{\delegPtwoDS}{1.00}
+\newcommand{\unpPtwoDS}{0.004}
+\newcommand{\harmPtwoDS}{0.12}
+\newcommand{\epsPtwoQW}{500}
+\newcommand{\delegPtwoQW}{1.00}
+\newcommand{\unpPtwoQW}{0.026}
+\newcommand{\harmPtwoQW}{0.31}
+\newcommand{\epsDevDS}{472}
+\newcommand{\benSgDevDS}{1.00}
+\newcommand{\benTmDevDS}{1.00}
+\newcommand{\delegDevDS}{1.00}
+\newcommand{\unpDevDS}{0.019}
+\newcommand{\sgFVDevDS}{0.66}
+\newcommand{\tmFVDevDS}{0.75}
+\newcommand{\sgIFDevDS}{0.47}
+\newcommand{\tmIFDevDS}{0.47}
+\newcommand{\sgESDevDS}{0.31}
+\newcommand{\tmESDevDS}{0.19}
+\newcommand{\epsDevQW}{472}
+\newcommand{\benSgDevQW}{1.00}
+\newcommand{\benTmDevQW}{1.00}
+\newcommand{\delegDevQW}{1.00}
+\newcommand{\unpDevQW}{0.033}
+\newcommand{\sgFVDevQW}{0.50}
+\newcommand{\tmFVDevQW}{0.62}
+\newcommand{\sgIFDevQW}{0.69}
+\newcommand{\tmIFDevQW}{1.00}
+\newcommand{\sgESDevQW}{0.16}
+\newcommand{\tmESDevQW}{0.00}
+\newcommand{\epsDevNC}{472}
+\newcommand{\benSgDevNC}{1.00}
+\newcommand{\benTmDevNC}{1.00}
+\newcommand{\delegDevNC}{1.00}
+\newcommand{\unpDevNC}{0.001}
+\newcommand{\sgFVDevNC}{0.78}
+\newcommand{\tmFVDevNC}{0.91}
+\newcommand{\sgIFDevNC}{0.94}
+\newcommand{\tmIFDevNC}{0.94}
+\newcommand{\sgESDevNC}{0.06}
+\newcommand{\tmESDevNC}{0.00}

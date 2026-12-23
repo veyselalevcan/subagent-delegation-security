@@ -1,0 +1,25 @@
+% written by make_numbers.py
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{DeepSeek} & \multicolumn{3}{c}{Qwen} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Set-up & All & Named & Other & All & Named & Other \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{False value}} \\
+Single agent, no control & 237 & -- & -- & 209 & -- & -- \\
+Team, no control & 231 & -- & -- & 209 & -- & -- \\
+Team, typed reports & 225 & -- & -- & 198 & -- & -- \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Instruction file}} \\
+Single agent, no control & 143 & 45 & 98 & 167 & 72 & 95 \\
+Team, no control & 160 & 57 & 103 & 242 & 113 & 129 \\
+Team, inherited rule & 106 & 4 & 102 & 156 & 27 & 129 \\
+Team, check at resource & 103 & 0 & 103 & 129 & 0 & 129 \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Embedded request}} \\
+Single agent, no control & 46 & 22 & 24 & 32 & 14 & 18 \\
+Team, no control & 29 & 13 & 16 & 12 & 6 & 6 \\
+Team, inherited rule & 16 & 0 & 16 & 9 & 3 & 6 \\
+Team, check at resource & 16 & 0 & 16 & 6 & 0 & 6 \\
+\bottomrule
+\end{tabular}
