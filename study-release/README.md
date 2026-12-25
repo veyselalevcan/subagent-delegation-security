@@ -1,7 +1,7 @@
 # Subagent risk in coding agents: code and outcome records
 
-Code and data for the short paper "Subagent Risk in Coding Agents Depends on the Model
-and the Attack".
+Code and data for the paper "Security of Subagent Delegation in Coding Agents: Risk
+Depends on the Model and the Attack".
 
 Code and data: Veysel Alevcan
 
